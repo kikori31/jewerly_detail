@@ -1,0 +1,118 @@
+/* jewerly_detail.css */
+#wrap{}
+#wrap .hero_bnr{
+    background:radial-gradient(circle,rgba(221, 125, 28, 0.567)0%, rgb(109, 0, 4)33%);
+    height:100vh;
+    /* height:950px; */
+    position: relative;
+    overflow: hidden;
+}
+#wrap .hero_bnr::after{
+    background-image: url(../images/red_texture.jpg);
+    background-size:cover;
+    background-position: 50% 80%;
+    opacity: 0.2;
+    content: ''; display: block;
+    width:100%; height: 100%;
+    position:absolute; top:0; left:0;
+}
+/* 히어로 타이틀 */
+#wrap .hero_bnr .desc{
+    display: flex; 
+    flex-flow:column nowrap;
+    align-items: center;
+    position: absolute;
+    top:50%; left:50%;
+    transform: translate(-50%,-50%);
+    z-index: 999;
+}
+#wrap .hero_bnr .twinkle {
+    width:180px;
+    animation: twinkleani ease 3s infinite;
+}
+#wrap .hero_bnr .twinkle img {width:100%;}
+#wrap .hero_bnr .desc > * {color: #fff;}
+#wrap .hero_bnr .desc .date {
+    font-size:1.25rem;
+    border: 0.7px solid #fff;
+    border-radius: 50px;
+    padding:7px 22px;
+    margin-bottom: 25px;
+}
+#wrap .hero_bnr .desc .title{
+    font-size:5.625rem;
+    font-family: 'Playfair Display', serif;
+    font-style:italic;
+    margin-bottom: 35px;
+}
+#wrap .hero_bnr .desc .sub_title{
+    margin-bottom: 30px;
+    font-size:1.68rem;
+    margin-bottom: 100px;
+}
+#wrap .hero_bnr .desc em{
+    color:#f7ce53;
+    font-weight: 500;
+}
+#wrap .hero_bnr .desc .summary{
+    font-size:1.875rem;
+    margin-bottom: 80px;
+}
+#wrap .hero_bnr .item_g {
+    display:flex;
+    position:relative;
+    z-index: 990;
+}
+#wrap .hero_bnr .item_g .snow_neck {
+    width:25%;
+    position:absolute;
+    top:0;
+    left:8%;
+}
+#wrap .hero_bnr .item_g .snow_neck img {width: 100%;}
+#wrap .hero_bnr .item_g .heart_neck {
+    width:37%;
+    position: absolute;
+    right:3%;
+    top:-125px;
+}
+#wrap .hero_bnr .item_g .heart_neck img {width:100%}
+
+.snow_g {
+    position: absolute;
+    inset: 0;
+    pointer-events: none; /* 클릭 방해 방지 */
+}
+
+#wrap .hero_bnr .snow_g{
+}
+#wrap .hero_bnr .snow_g .snow{
+    position: absolute;
+    top:-30px;
+    opacity: 0;
+    animation: snow 10s linear infinite;
+
+} 
+#wrap .hero_bnr .snow_g .snow img{
+    width:100%;
+    /* width:20px; */
+    height: auto;
+    display: block;
+    
+}
+
+/* 반짝이는 효과 */
+@keyframes twinkleani{
+    0%{transform:scale(1.2);}
+    50%{transform: scale(0.6);}
+    100%{transform: scale(1.2);}
+}
+
+@keyframes snow{
+    0%{opacity:0; transform: translateY(0);}
+    20%{opacity:1; transform: translate(-15px, 20vh);}
+    40%{opacity:1; transform: translate(15px, 40vh);}
+    60%{opacity:1; transform: translate(-15px, 60vh);}
+    80%{opacity:1; transform: translate(0, 80vh);}
+    100%{opacity:0; transform: translateY(100vh);}
+}
